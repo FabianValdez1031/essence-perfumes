@@ -2,63 +2,62 @@
 <!DOCTYPE html>
 <html lang="es">
 
-
 <head>
 
-    <!-- CONFIGURACION GENERAL -->
+    <!-- =====================================
+         1. CONFIGURACIÓN GENERAL
+    ====================================== -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="646KDm6i_1PZ8wJ2Zr0GrEcGN47V1lRipCbeL5vtCA8" />
+    <meta name="google-site-verification" content="646KDm6i_1PZ8wJ2Zr0GrEcGN47V1lRipCbeL5vtCA8">
+    <meta name="theme-color" content="#F8F5EF">
 
+    <!-- =====================================
+         2. SEO PRINCIPAL
+    ====================================== -->
 
-    
-    <!-- SEO PRINCIPAL -->
-    <title>Perfumes para Hombre y Mujer en Callao | Essence Perfumes</title>
+    <title>Perfumes para Hombre y Mujer | Essence Perfumes</title>
 
     <meta name="description" content="Explora Essence Perfumes y descubre fragancias para hombre y mujer en Callao, Perú. Conoce nuestra colección de perfumes y encuentra tu aroma ideal.">
 
     <meta name="robots" content="index, follow">
-
     <meta name="author" content="Essence Perfumes">
 
-    <meta name="theme-color" content="#F8F5EF">
+    <!-- =====================================
+         3. REDES SOCIALES
+    ====================================== -->
 
-    <!-- REDES SOCIALES -->
     <meta property="og:type" content="website">
-
     <meta property="og:title" content="Perfumes para Hombre y Mujer en Callao | Essence Perfumes">
-
     <meta property="og:description" content="Descubre Essence Perfumes y encuentra fragancias para hombre y mujer. Explora nuestra colección de perfumes.">
-
     <meta property="og:locale" content="es_PE">
 
-    <!-- VERIFICACION GOOGLE SEARCH CONSOLE -->
-    <meta name="google-site-verification" content="646KDm6i_1PZ8wJ2Zr0GrEcGN47V1lRipCbeL5vtCA8" />
+    <!-- =====================================
+         4. URL CANÓNICA Y FAVICON
+    ====================================== -->
 
     <link rel="canonical" href="https://fabianvaldez1031.github.io/essence-perfumes/">
-
-    <!-- IDIOMA -->
-    <meta http-equiv="content-language" content="es">
-
-    <!-- FAVICON -->
     <link rel="icon" type="image/jpeg" href="images/logo.jpg">
 
-    <!-- HOJA DE ESTILOS -->
+    <!-- =====================================
+         5. BOOTSTRAP Y CSS PERSONALIZADO
+    ====================================== -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 
-
 </head>
-
 
 <body>
 
     <!-- =====================================
-         1. MENU DE NAVEGACION
+         1. MENÚ DE NAVEGACIÓN
     ====================================== -->
 
     <header class="header">
 
-        <nav class="navbar" aria-label="Navegación principal">
+        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
 
             <!-- LOGO -->
             <a href="#inicio" class="logo">
@@ -67,20 +66,43 @@
             </a>
 
             <!-- ENLACES -->
-            <ul class="nav-links">
+            <ul class="nav-links navbar-nav">
 
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#galeria">Promociones</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-                <li><a href="#newsletter">Newsletter</a></li>
-                <li><a href="#faq">Preguntas frecuentes</a></li>
-                <li><a href="#pagos">Métodos de pago</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#nosotros">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#productos">Productos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#galeria">Promociones</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#newsletter">Suscripcion</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#faq">Preguntas frecuentes</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#pagos">Métodos de pago</a>
+                </li>
 
             </ul>
 
-            <!-- BOTON DE COMPRA -->
+            <!-- BOTÓN DE COMPRA -->
             <a href="#productos" class="btn-nav">
                 Comprar ahora
             </a>
@@ -90,33 +112,32 @@
     </header>
 
 
+    <!-- =====================================
+         CONTENIDO PRINCIPAL
+    ====================================== -->
+
     <main>
 
         <!-- =====================================
              2. PORTADA PRINCIPAL (HERO)
         ====================================== -->
 
-        <section class="hero" id="inicio">
+        <section class="hero row align-items-center" id="inicio">
 
-            <!-- CONTENIDO -->
-            <div class="hero-content">
+            <div class="hero-content col-12 col-lg-6">
 
-                <span class="hero-etiqueta">
+                <span class="hero-etiqueta d-block">
                     EL ARTE DE LA PERFUMERÍA
                 </span>
 
-                
-                <p>
-                Descubre Essence Perfumes, tu espacio para encontrar
-                perfumes y fragancias para hombre y mujer en Callao.
-                Encuentra aromas que reflejen tu personalidad y estilo.
-                </p>
-
+                <h1 class="display-5">
+                    Essence Perfumes: encuentra tu aroma ideal
+                </h1>
 
                 <p>
-                    Descubre nuestra colección de perfumes y fragancias
-                    para hombre y mujer. Encuentra el aroma ideal que
-                    refleja tu personalidad y estilo en cada ocasión.
+                    Descubre Essence Perfumes y explora nuestra colección
+                    de fragancias para hombre y mujer. Encuentra aromas
+                    elegantes, frescos e intensos para cada ocasión.
                 </p>
 
                 <a href="#productos" class="btn-hero">
@@ -126,76 +147,77 @@
             </div>
 
             <!-- IMAGEN PRINCIPAL -->
-            <div class="hero-image">
+            <div class="hero-image col-12 col-lg-6">
 
                 <img
-                 src="images/perfume-principal.jpg"
+                    src="images/perfume-principal.jpg"
                     alt="Perfume elegante de la colección Essence Perfumes"
-                        fetchpriority="high"
-                         decoding="async">
-                </div>
+                    class="img-fluid rounded"
+                    fetchpriority="high"
+                    decoding="async">
+
+            </div>
+
         </section>
 
 
         <!-- =====================================
-             3. PRESENTACION (NOSOTROS)
+             3. PRESENTACIÓN DE LA EMPRESA
         ====================================== -->
 
-        <section class="nosotros" id="nosotros">
+        <section class="nosotros container py-5 bg-light" id="nosotros">
 
-            <!-- IMAGEN -->
-            <div class="nosotros-image">
+            <div class="row align-items-center g-4">
 
-                <img
-                    src="images/perfumeria.jpg"
-                    alt="Colección de fragancias y perfumes de Essence Perfumes"
-                    loading="lazy">
+                <!-- IMAGEN -->
+                <div class="nosotros-image col-12 col-lg-6">
 
-                <div class="nosotros-etiqueta">
+                    <img
+                        src="images/perfumeria.jpg"
+                        alt="Colección de fragancias y perfumes de Essence Perfumes"
+                        class="img-fluid rounded"
+                        loading="lazy">
 
-                    <span>ESSENCE</span>
-
-                    <p>El arte de elegir tu fragancia</p>
+                    <div class="nosotros-etiqueta">
+                        <span>ESSENCE</span>
+                        <p>El arte de elegir tu fragancia</p>
+                    </div>
 
                 </div>
 
-            </div>
+                <!-- CONTENIDO -->
+                <div class="nosotros-content col-12 col-lg-6">
 
-            <!-- CONTENIDO -->
-            <div class="nosotros-content">
+                    <span class="nosotros-subtitulo">
+                        NUESTRA HISTORIA
+                    </span>
 
-                <span class="nosotros-subtitulo">
-                    NUESTRA HISTORIA
-                </span>
+                    <h2>
+                        Más que un perfume,<br>
+                        una identidad.
+                    </h2>
 
-                <h2>
-                    Más que un perfume,<br>
-                    una identidad.
-                </h2>
-
-                
                     <p>
-                         En Essence Perfumes creemos que cada fragancia
-                         transmite una personalidad única. Descubre nuestra
-                         colección de perfumes para hombre y mujer, explora
-                         diferentes aromas y encuentra una fragancia que
-                         represente tu esencia y estilo.
+                        En Essence Perfumes creemos que cada fragancia
+                        transmite una personalidad única. Descubre nuestra
+                        colección de perfumes para hombre y mujer, explora
+                        diferentes aromas y encuentra una fragancia que
+                        represente tu esencia y estilo.
                     </p>
 
-                    
-                        <p>
-                            Explora nuestra
-                            <a href="#productos">colección de perfumes</a>
-                            y descubre fragancias elegantes, frescas e intensas.
-                            Encuentra el aroma que acompaña tu día a día o
-                            elige una opción especial para regalar.
-                        </p>
+                    <p>
+                        Explora nuestra
+                        <a href="#productos">colección de perfumes</a>
+                        y descubre fragancias elegantes, frescas e intensas.
+                        Encuentra el aroma que acompaña tu día a día o
+                        elige una opción especial para regalar.
+                    </p>
 
+                    <a href="#productos" class="btn-nosotros">
+                        Descubre nuestra colección →
+                    </a>
 
-
-                <a href="#productos" class="btn-nosotros">
-                    Descubre nuestra colección →
-                </a>
+                </div>
 
             </div>
 
@@ -203,12 +225,11 @@
 
 
         <!-- =====================================
-             4. CATALOGO DE PRODUCTOS
+             4. CATÁLOGO DE PRODUCTOS
         ====================================== -->
 
         <section class="productos" id="productos">
 
-            <!-- TITULO -->
             <div class="productos-titulo">
 
                 <span class="productos-subtitulo">
@@ -223,54 +244,42 @@
 
             </div>
 
-            <!-- CONTENEDOR DE PRODUCTOS -->
             <div class="productos-container">
 
                 <!-- PRODUCTO 1 -->
                 <article class="producto-card">
 
-                    <span class="producto-etiqueta">
-                        POPULAR
-                    </span>
+                    <span class="producto-etiqueta">POPULAR</span>
 
-                    
-                        <img
-                            src="images/sauvage.jpg"
-                            alt="Dior Sauvage, fragancia masculina"
-                            width="600"
-                            height="600"
-                            loading="lazy"
-                            decoding="async">
+                    <img
+                        src="images/sauvage.jpg"
+                        alt="Dior Sauvage, fragancia masculina"
+                        width="600"
+                        height="600"
+                        loading="lazy"
+                        decoding="async">
 
+                    <h3>Dior Sauvage Eau de Toilette</h3>
 
-                    
-                        <h3>Dior Sauvage Eau de Toilette</h3>
+                    <p>
+                        Descubre Dior Sauvage, una fragancia masculina
+                        reconocida por su carácter fresco, intenso y
+                        amaderado. Una opción para quienes buscan un
+                        aroma elegante y distintivo.
+                    </p>
 
-                        <p>
-                            Descubre Dior Sauvage, una fragancia masculina
-                            reconocida por su carácter fresco, intenso y
-                            amaderado. Una opción para quienes buscan un
-                            aroma elegante y distintivo.
-                        </p>
-
-
-                    <span class="producto-precio">
-                        S/ 350.00
-                    </span>
+                    <span class="producto-precio">S/ 350.00</span>
 
                     <a href="#contacto" class="btn-producto">
-                         Consultar por este perfume →
+                        Consultar por este perfume →
                     </a>
 
                 </article>
 
-
                 <!-- PRODUCTO 2 -->
                 <article class="producto-card">
 
-                    <span class="producto-etiqueta">
-                        EXCLUSIVO
-                    </span>
+                    <span class="producto-etiqueta">EXCLUSIVO</span>
 
                     <img
                         src="images/chanel.jpg"
@@ -280,34 +289,27 @@
                         loading="lazy"
                         decoding="async">
 
-                    
-                        <h3>Chanel Coco</h3>
+                    <h3>Chanel Coco</h3>
 
-                        <p>
-                            Descubre una fragancia femenina sofisticada
-                            que combina elegancia y personalidad.
-                            Una alternativa para quienes prefieren
-                            aromas distintivos y refinados.
-                        </p>
+                    <p>
+                        Descubre una fragancia femenina sofisticada
+                        que combina elegancia y personalidad.
+                        Una alternativa para quienes prefieren
+                        aromas distintivos y refinados.
+                    </p>
 
-
-                    <span class="producto-precio">
-                        S/ 420.00
-                    </span>
+                    <span class="producto-precio">S/ 420.00</span>
 
                     <a href="#contacto" class="btn-producto">
-                         Consultar por este perfume →
+                        Consultar por este perfume →
                     </a>
 
                 </article>
 
-
                 <!-- PRODUCTO 3 -->
                 <article class="producto-card">
 
-                    <span class="producto-etiqueta">
-                        OFERTA
-                    </span>
+                    <span class="producto-etiqueta">OFERTA</span>
 
                     <img
                         src="images/goodgirl.jpg"
@@ -317,34 +319,27 @@
                         loading="lazy"
                         decoding="async">
 
-                    
-                            <h3>Carolina Herrera Good Girl</h3>
+                    <h3>Carolina Herrera Good Girl</h3>
 
-                            <p>
-                                Una fragancia femenina con un carácter
-                                moderno y seductor. Ideal para quienes
-                                buscan un perfume con personalidad
-                                y un estilo sofisticado.
-                            </p>
+                    <p>
+                        Una fragancia femenina con un carácter
+                        moderno y seductor. Ideal para quienes
+                        buscan un perfume con personalidad
+                        y un estilo sofisticado.
+                    </p>
 
-
-                    <span class="producto-precio">
-                        S/ 390.00
-                    </span>
+                    <span class="producto-precio">S/ 390.00</span>
 
                     <a href="#contacto" class="btn-producto">
-                         Consultar por este perfume →
+                        Consultar por este perfume →
                     </a>
 
                 </article>
 
-
                 <!-- PRODUCTO 4 -->
                 <article class="producto-card">
 
-                    <span class="producto-etiqueta">
-                        NOVEDAD
-                    </span>
+                    <span class="producto-etiqueta">NOVEDAD</span>
 
                     <img
                         src="images/eros.jpg"
@@ -354,23 +349,19 @@
                         loading="lazy"
                         decoding="async">
 
-                   
-                        <h3>Versace Eros</h3>
+                    <h3>Versace Eros</h3>
 
-                        <p>
-                            Descubre Versace Eros, una fragancia
-                            masculina de carácter fresco e intenso.
-                            Una propuesta para quienes disfrutan
-                            de aromas llamativos y modernos.
-                        </p>
+                    <p>
+                        Descubre Versace Eros, una fragancia
+                        masculina de carácter fresco e intenso.
+                        Una propuesta para quienes disfrutan
+                        de aromas llamativos y modernos.
+                    </p>
 
-
-                    <span class="producto-precio">
-                        S/ 320.00
-                    </span>
+                    <span class="producto-precio">S/ 320.00</span>
 
                     <a href="#contacto" class="btn-producto">
-                         Consultar por este perfume →
+                        Consultar por este perfume →
                     </a>
 
                 </article>
@@ -384,20 +375,17 @@
              5. PRODUCTO DESTACADO
         ====================================== -->
 
-        <section class="destacado" id="destacado">
+        <section class="destacado py-5" id="destacado">
 
-            <!-- INFORMACION -->
-            <div class="destacado-contenido">
+            <!-- INFORMACIÓN -->
+            <div class="destacado-contenido p-4">
 
                 <span class="destacado-etiqueta">
                     SELECCIÓN EXCLUSIVA ESSENCE
                 </span>
 
-                <h2>
-                    Una fragancia que deja huella.
-                </h2>
+                <h2>Una fragancia que deja huella.</h2>
 
-                
                 <p class="destacado-descripcion">
                     Descubre una experiencia olfativa que combina
                     elegancia y personalidad. Explora las notas
@@ -405,41 +393,34 @@
                     aroma que se adapte a tu estilo y a cada ocasión.
                 </p>
 
-
                 <!-- NOTAS OLFATIVAS -->
                 <div class="destacado-notas">
 
                     <div class="nota">
-
                         <span>01</span>
 
                         <div>
                             <h4>Notas de salida</h4>
                             <p>Bergamota y pimienta</p>
                         </div>
-
                     </div>
 
                     <div class="nota">
-
                         <span>02</span>
 
                         <div>
                             <h4>Notas de corazón</h4>
                             <p>Lavanda y especias</p>
                         </div>
-
                     </div>
 
                     <div class="nota">
-
                         <span>03</span>
 
                         <div>
                             <h4>Notas de fondo</h4>
                             <p>Vainilla y madera</p>
                         </div>
-
                     </div>
 
                 </div>
@@ -460,8 +441,8 @@
 
             </div>
 
-            <!-- DECORACION -->
-            <div class="destacado-decoracion">
+            <!-- DECORACIÓN -->
+            <div class="destacado-decoracion d-flex">
 
                 <div class="decoracion-circulo">
 
@@ -470,7 +451,6 @@
                     <div class="decoracion-linea"></div>
 
                     <h3>EXCLUSIVE</h3>
-
                     <p>EAU DE PARFUM</p>
 
                     <span class="decoracion-numero">01</span>
@@ -490,10 +470,10 @@
              6. OPINIONES DE CLIENTES
         ====================================== -->
 
-        <section class="opiniones" id="opiniones">
+        <section class="opiniones py-5" id="opiniones">
 
-            <!-- TITULO -->
-            <div class="opiniones-titulo">
+            <!-- TÍTULO -->
+            <div class="opiniones-titulo text-center mb-4">
 
                 <span>EXPERIENCIAS ESSENCE</span>
 
@@ -521,15 +501,23 @@
 
                 </div>
 
-                <!-- ESTADISTICAS -->
+                <!-- ESTADÍSTICAS -->
                 <div class="resumen-estadistica">
 
                     <div class="estadistica">
 
                         <span>Calidad de fragancias</span>
 
-                        <div class="barra">
-                            <div class="barra-95"></div>
+                        <div class="progress barra">
+                            <div
+                                class="progress-bar"
+                                role="progressbar"
+                                style="width: 95%;"
+                                aria-label="Calidad de fragancias"
+                                aria-valuenow="95"
+                                aria-valuemin="0"
+                                aria-valuemax="100">
+                            </div>
                         </div>
 
                     </div>
@@ -538,8 +526,16 @@
 
                         <span>Atención al cliente</span>
 
-                        <div class="barra">
-                            <div class="barra-90"></div>
+                        <div class="progress barra">
+                            <div
+                                class="progress-bar"
+                                role="progressbar"
+                                style="width: 90%;"
+                                aria-label="Atención al cliente"
+                                aria-valuenow="90"
+                                aria-valuemin="0"
+                                aria-valuemax="100">
+                            </div>
                         </div>
 
                     </div>
@@ -548,8 +544,16 @@
 
                         <span>Experiencia de compra</span>
 
-                        <div class="barra">
-                            <div class="barra-98"></div>
+                        <div class="progress barra">
+                            <div
+                                class="progress-bar"
+                                role="progressbar"
+                                style="width: 98%;"
+                                aria-label="Experiencia de compra"
+                                aria-valuenow="98"
+                                aria-valuemin="0"
+                                aria-valuemax="100">
+                            </div>
                         </div>
 
                     </div>
@@ -561,7 +565,6 @@
             <!-- TESTIMONIOS -->
             <div class="opiniones-container">
 
-                <!-- OPINION 1 -->
                 <article class="opinion-card">
 
                     <div class="opinion-superior">
@@ -593,8 +596,6 @@
 
                 </article>
 
-
-                <!-- OPINION 2 -->
                 <article class="opinion-card">
 
                     <div class="opinion-superior">
@@ -625,8 +626,6 @@
 
                 </article>
 
-
-                <!-- OPINION 3 -->
                 <article class="opinion-card">
 
                     <div class="opinion-superior">
@@ -668,10 +667,10 @@
 
         <section class="faq" id="faq">
 
-            <div class="faq-contenido">
+            <div class="faq-contenido container py-5">
 
-                <!-- INTRODUCCION -->
-                <div class="faq-introduccion">
+                <!-- INTRODUCCIÓN -->
+                <div class="faq-introduccion mb-4">
 
                     <span>PREGUNTAS FRECUENTES</span>
 
@@ -689,7 +688,7 @@
                 </div>
 
                 <!-- LISTA DE PREGUNTAS -->
-                <div class="faq-preguntas">
+                <div class="faq-preguntas d-flex flex-column gap-3">
 
                     <details class="faq-item">
 
@@ -705,7 +704,6 @@
 
                     </details>
 
-
                     <details class="faq-item">
 
                         <summary>
@@ -720,7 +718,6 @@
 
                     </details>
 
-
                     <details class="faq-item">
 
                         <summary>
@@ -734,7 +731,6 @@
 
                     </details>
 
-
                     <details class="faq-item">
 
                         <summary>
@@ -747,7 +743,6 @@
                         </p>
 
                     </details>
-
 
                     <details class="faq-item">
 
@@ -763,7 +758,6 @@
                         </p>
 
                     </details>
-
 
                     <details class="faq-item">
 
@@ -786,12 +780,12 @@
 
 
         <!-- =====================================
-             8. GALERIA Y PROMOCIONES
+             8. GALERÍA Y PROMOCIONES
         ====================================== -->
 
         <section class="galeria" id="galeria">
 
-            <!-- TITULO -->
+            <!-- TÍTULO -->
             <div class="galeria-titulo">
 
                 <span class="galeria-subtitulo">
@@ -806,67 +800,58 @@
 
             </div>
 
-            <!-- CARRUSEL -->
-            <div class="carrusel">
+            <!-- CARRUSEL BOOTSTRAP -->
+            <div id="carouselEssence" class="carrusel carousel slide">
 
-                <div class="carrusel-imagenes">
+                <div class="carousel-inner">
 
-                    <!-- DIAPOSITIVA 1 -->
-                    <article class="slide" id="slide1">
+                    <div class="carousel-item active slide">
 
                         <img
                             src="images/prom1.jpg"
                             alt="Promociones y ofertas especiales de perfumes"
+                            class="d-block w-100"
                             loading="lazy">
 
                         <div class="slide-texto">
 
                             <span>OFERTA ESPECIAL</span>
-
                             <h3>20% de descuento</h3>
-
                             <p>En perfumes seleccionados.</p>
 
                         </div>
 
-                    </article>
+                    </div>
 
-
-                    <!-- DIAPOSITIVA 2 -->
-                    <article class="slide" id="slide2">
+                    <div class="carousel-item slide">
 
                         <img
                             src="images/prom2.jpg"
                             alt="Ediciones especiales de perfumes"
-                            loading="lazy"
-                        >
+                            class="d-block w-100"
+                            loading="lazy">
 
                         <div class="slide-texto">
 
                             <span>COLECCIÓN PREMIUM</span>
-
                             <h3>Ediciones especiales</h3>
-
                             <p>Fragancias para momentos únicos.</p>
 
                         </div>
 
-                    </article>
+                    </div>
 
-
-                    <!-- DIAPOSITIVA 3 -->
-                    <article class="slide" id="slide3">
+                    <div class="carousel-item slide">
 
                         <img
                             src="images/prom3.jpg"
                             alt="Regalos de perfumes"
-                            loading="lazy"
-                        >
+                            class="d-block w-100"
+                            loading="lazy">
 
                         <div class="slide-texto">
 
                             <span>EL REGALO PERFECTO</span>
-
                             <h3>Regala elegancia</h3>
 
                             <p>
@@ -875,20 +860,73 @@
 
                         </div>
 
-                    </article>
+                    </div>
 
                 </div>
 
-                <!-- CONTROLES DEL CARRUSEL -->
-                <div class="carrusel-botones" aria-label="Navegación de promociones">
+                <!-- INDICADORES -->
+                <div class="carousel-indicators">
 
-                    <a href="#slide1" aria-label="Ver promoción 1"></a>
+                    <button
+                        type="button"
+                        data-bs-target="#carouselEssence"
+                        data-bs-slide-to="0"
+                        class="active"
+                        aria-current="true"
+                        aria-label="Promoción 1">
+                    </button>
 
-                    <a href="#slide2" aria-label="Ver promoción 2"></a>
+                    <button
+                        type="button"
+                        data-bs-target="#carouselEssence"
+                        data-bs-slide-to="1"
+                        aria-label="Promoción 2">
+                    </button>
 
-                    <a href="#slide3" aria-label="Ver promoción 3"></a>
+                    <button
+                        type="button"
+                        data-bs-target="#carouselEssence"
+                        data-bs-slide-to="2"
+                        aria-label="Promoción 3">
+                    </button>
 
                 </div>
+
+                <!-- BOTÓN ANTERIOR -->
+                <button
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselEssence"
+                    data-bs-slide="prev">
+
+                    <span
+                        class="carousel-control-prev-icon"
+                        aria-hidden="true">
+                    </span>
+
+                    <span class="visually-hidden">
+                        Anterior
+                    </span>
+
+                </button>
+
+                <!-- BOTÓN SIGUIENTE -->
+                <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselEssence"
+                    data-bs-slide="next">
+
+                    <span
+                        class="carousel-control-next-icon"
+                        aria-hidden="true">
+                    </span>
+
+                    <span class="visually-hidden">
+                        Siguiente
+                    </span>
+
+                </button>
 
             </div>
 
@@ -899,16 +937,18 @@
              9. BENEFICIOS
         ====================================== -->
 
-        <section class="beneficios" id="beneficios">
+        <section class="beneficios py-5" id="beneficios">
 
-            <!-- TITULO -->
-            <div class="beneficios-titulo">
+            <!-- TÍTULO -->
+            <div class="beneficios-titulo text-center mb-4">
 
                 <span class="beneficios-subtitulo">
                     LA EXPERIENCIA ESSENCE
                 </span>
 
-                <h2>¿Por qué elegirnos?</h2>
+                <h2 class="text-dark">
+                    ¿Por qué elegirnos?
+                </h2>
 
                 <p>
                     Queremos que encontrar tu fragancia ideal
@@ -917,65 +957,86 @@
 
             </div>
 
-            <!-- TARJETAS -->
+            <!-- CONTENEDOR DE TARJETAS -->
             <div class="beneficios-container">
 
-                <article class="beneficio-card">
+                <article class="beneficio-card card">
 
-                    <div class="beneficio-icono" aria-hidden="true">
-                        ✦
+                    <div class="card-body">
+
+                        <div class="beneficio-icono" aria-hidden="true">
+                            ✦
+                        </div>
+
+                        <h3 class="card-title">
+                            Fragancias seleccionadas
+                        </h3>
+
+                        <p>
+                            Una selección de aromas para diferentes estilos y ocasiones.
+                        </p>
+
                     </div>
-
-                    <h3>Fragancias seleccionadas</h3>
-
-                    <p>
-                        Una selección de aromas para diferentes estilos y ocasiones.
-                    </p>
 
                 </article>
 
+                <article class="beneficio-card card">
 
-                <article class="beneficio-card">
+                    <div class="card-body">
 
-                    <div class="beneficio-icono" aria-hidden="true">
-                        ♡
+                        <div class="beneficio-icono" aria-hidden="true">
+                            ♡
+                        </div>
+
+                        <h3 class="card-title">
+                            Atención personalizada
+                        </h3>
+
+                        <p>
+                            Te ayudamos a encontrar el perfume que mejor represente tu esencia.
+                        </p>
+
                     </div>
-
-                    <h3>Atención personalizada</h3>
-
-                    <p>
-                        Te ayudamos a encontrar el perfume que mejor represente tu esencia.
-                    </p>
 
                 </article>
 
+                <article class="beneficio-card card">
 
-                <article class="beneficio-card">
+                    <div class="card-body">
 
-                    <div class="beneficio-icono" aria-hidden="true">
-                        ➤
+                        <div class="beneficio-icono" aria-hidden="true">
+                            ➤
+                        </div>
+
+                        <h3 class="card-title">
+                            Entregas coordinadas
+                        </h3>
+
+                        <p>
+                            Coordinamos la entrega de tu pedido según tu ubicación.
+                        </p>
+
                     </div>
-
-                    <h3>Entregas coordinadas</h3>
-
-                    <p>
-                        Coordinamos la entrega de tu pedido según tu ubicación.
-                    </p>
 
                 </article>
 
+                <article class="beneficio-card card">
 
-                <article class="beneficio-card">
+                    <div class="card-body">
 
-                    <div class="beneficio-icono" aria-hidden="true">
-                        ✓
+                        <div class="beneficio-icono" aria-hidden="true">
+                            ✓
+                        </div>
+
+                        <h3 class="card-title">
+                            Compra sencilla
+                        </h3>
+
+                        <p>
+                            Consulta nuestros productos y coordina tu pedido fácilmente.
+                        </p>
+
                     </div>
-
-                    <h3>Compra sencilla</h3>
-
-                    <p>
-                        Consulta nuestros productos y coordina tu pedido fácilmente.
-                    </p>
 
                 </article>
 
@@ -988,76 +1049,84 @@
              10. NEWSLETTER
         ====================================== -->
 
-        
-<section class="newsletter" id="newsletter">
+        <section class="newsletter" id="newsletter">
 
-    <div class="newsletter-contenido">
+            <div class="newsletter-contenido">
 
-        <span class="newsletter-etiqueta">
-            <span class="newsletter-linea"></span>
-            THE ESSENCE EXPERIENCE
-            <span class="newsletter-linea"></span>
-        </span>
+                <!-- ETIQUETA -->
+                <span class="newsletter-etiqueta">
+                    <span class="newsletter-linea"></span>
+                    THE ESSENCE EXPERIENCE
+                    <span class="newsletter-linea"></span>
+                </span>
+                <span class="d-none">
+                    Contenido complementario
+                </span>
 
-        <h2>
-            El arte de descubrir
-            <span>nuevas fragancias.</span>
-        </h2>
+                <!-- TÍTULO -->
+                <h2>
+                    El arte de descubrir
+                    <span>nuevas fragancias.</span>
+                </h2>
 
-        <p class="newsletter-descripcion">
-            Déjate envolver por un universo de aromas exclusivos.
-            Recibe novedades, lanzamientos y beneficios especiales
-            directamente en tu correo.
-        </p>
+                <!-- DESCRIPCIÓN -->
+                <p class="newsletter-descripcion">
+                    Déjate envolver por un universo de aromas exclusivos.
+                    Recibe novedades, lanzamientos y beneficios especiales
+                    directamente en tu correo.
+                </p>
 
-        <form class="newsletter-formulario">
+                <!-- FORMULARIO -->
+                <form class="newsletter-formulario">
 
-            <div class="newsletter-campo">
+                    <div class="newsletter-campo">
 
-                <label for="newsletter-correo">
-                    CORREO ELECTRÓNICO
-                </label>
+                        <label for="newsletter-correo">
+                            CORREO ELECTRÓNICO
+                        </label>
 
-                <input
-                    type="email"
-                    id="newsletter-correo"
-                    name="newsletter-correo"
-                    placeholder="Tu dirección de correo"
-                    autocomplete="email"
-                    required
-                >
+                        <input
+                            type="email"
+                            id="newsletter-correo"
+                            name="newsletter-correo"
+                            placeholder="Tu dirección de correo"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+                    <button type="submit">
+                        UNIRME
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+                <!-- MENSAJE DE SEGURIDAD -->
+                <div class="newsletter-seguridad">
+
+                    <span>✧</span>
+
+                    <small>
+                        Exclusividad, inspiración y elegancia.
+                        Sin spam, solo esencia.
+                    </small>
+
+                </div>
 
             </div>
 
-            <button type="submit">
-                UNIRME
-                <span>→</span>
-            </button>
-
-        </form>
-
-        <div class="newsletter-seguridad">
-            <span>✧</span>
-            <small>
-                Exclusividad, inspiración y elegancia.
-                Sin spam, solo esencia.
-            </small>
-        </div>
-
-    </div>
-
-</section>
-
+        </section>
 
 
         <!-- =====================================
-             11. METODOS DE PAGO
+             11. MÉTODOS DE PAGO
         ====================================== -->
 
-        <section class="pagos" id="pagos">
+        <section class="pagos py-5" id="pagos">
 
-            <!-- TITULO -->
-            <div class="pagos-titulo">
+            <!-- TÍTULO -->
+            <div class="pagos-titulo text-center mb-4">
 
                 <span>COMPRA CON CONFIANZA</span>
 
@@ -1070,7 +1139,7 @@
 
             </div>
 
-            <!-- METODOS -->
+            <!-- MÉTODOS DE PAGO -->
             <div class="pagos-contenedor">
 
                 <article class="pago-card">
@@ -1085,7 +1154,6 @@
 
                 </article>
 
-
                 <article class="pago-card">
 
                     <div class="pago-icono">02</div>
@@ -1097,7 +1165,6 @@
                     </p>
 
                 </article>
-
 
                 <article class="pago-card">
 
@@ -1113,6 +1180,51 @@
 
             </div>
 
+            <!-- ALERTA BOOTSTRAP -->
+            <div class="alert alert-warning" role="alert">
+
+                <strong>Importante:</strong>
+
+                Consulta con nuestro equipo los métodos de pago disponibles
+                antes de realizar tu pedido.
+
+            </div>
+
+            <!-- TABLA BOOTSTRAP -->
+            <div class="table-responsive">
+
+                <table class="table table-striped">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Método de pago</th>
+                            <th scope="col">Disponibilidad</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Transferencia bancaria</td>
+                            <td>Consultar</td>
+                        </tr>
+
+                        <tr>
+                            <td>Billeteras digitales</td>
+                            <td>Consultar</td>
+                        </tr>
+
+                        <tr>
+                            <td>Atención personalizada</td>
+                            <td>Disponible</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
             <!-- SEGURIDAD -->
             <div class="pagos-seguridad">
 
@@ -1123,6 +1235,9 @@
                 </p>
 
             </div>
+            <div class="alert alert-success" role="alert">
+                    Gracias por visitar Essence Perfumes.
+                </div>
 
         </section>
 
@@ -1131,12 +1246,12 @@
              12. CONTACTO
         ====================================== -->
 
-        <section class="contacto" id="contacto">
+        <section class="contacto py-5" id="contacto">
 
-            <!-- TITULO -->
-            <div class="contacto-titulo">
+            <!-- TÍTULO -->
+            <div class="contacto-titulo text-center mb-4">
 
-                <span class="contacto-subtitulo">
+                <span class="contacto-subtitulo text-primary">
                     ESTAMOS PARA AYUDARTE
                 </span>
 
@@ -1150,7 +1265,7 @@
 
             <div class="contacto-container">
 
-                <!-- INFORMACION DE CONTACTO -->
+                <!-- INFORMACIÓN DE CONTACTO -->
                 <div class="contacto-info">
 
                     <h3>Contáctanos</h3>
@@ -1160,7 +1275,6 @@
                         a encontrar el aroma ideal para ti.
                     </p>
 
-                    <!-- CORREO -->
                     <div class="contacto-dato">
 
                         <span aria-hidden="true">✉</span>
@@ -1172,7 +1286,6 @@
 
                     </div>
 
-                    <!-- TELEFONO -->
                     <div class="contacto-dato">
 
                         <span aria-hidden="true">☎</span>
@@ -1184,7 +1297,6 @@
 
                     </div>
 
-                    <!-- UBICACION -->
                     <div class="contacto-dato">
 
                         <span aria-hidden="true">⌖</span>
@@ -1198,11 +1310,9 @@
 
                 </div>
 
-
                 <!-- FORMULARIO DE CONTACTO -->
                 <form class="contacto-formulario">
 
-                    <!-- NOMBRE -->
                     <div class="campo">
 
                         <label for="nombre">
@@ -1213,15 +1323,13 @@
                             type="text"
                             id="nombre"
                             name="nombre"
+                            class="form-control"
                             placeholder="Escribe tu nombre"
                             autocomplete="name"
-                            required
-                        >
+                            required>
 
                     </div>
 
-
-                    <!-- CORREO -->
                     <div class="campo">
 
                         <label for="correo">
@@ -1232,15 +1340,13 @@
                             type="email"
                             id="correo"
                             name="correo"
+                            class="form-control"
                             placeholder="ejemplo@gmail.com"
                             autocomplete="email"
-                            required
-                        >
+                            required>
 
                     </div>
 
-
-                    <!-- TELEFONO -->
                     <div class="campo">
 
                         <label for="telefono">
@@ -1251,21 +1357,23 @@
                             type="tel"
                             id="telefono"
                             name="telefono"
+                            class="form-control"
                             placeholder="Tu número de teléfono"
-                            autocomplete="tel"
-                        >
+                            autocomplete="tel">
 
                     </div>
 
-
-                    <!-- PERFUME -->
                     <div class="campo">
 
                         <label for="perfume">
                             Perfume de interés
                         </label>
 
-                        <select id="perfume" name="perfume" required>
+                        <select
+                            id="perfume"
+                            name="perfume"
+                            class="form-select"
+                            required>
 
                             <option value="">
                                 Selecciona un perfume
@@ -1295,8 +1403,6 @@
 
                     </div>
 
-
-                    <!-- MENSAJE -->
                     <div class="campo">
 
                         <label for="mensaje">
@@ -1306,17 +1412,19 @@
                         <textarea
                             id="mensaje"
                             name="mensaje"
+                            class="form-control"
                             rows="5"
                             placeholder="Escribe tu consulta..."
-                            required
-                        ></textarea>
+                            required></textarea>
 
                     </div>
 
+                    <button
+                        type="submit"
+                        class="btn-contacto btn btn-outline-dark" btn-primary>
 
-                    <!-- BOTON -->
-                    <button type="submit" class="btn-contacto">
                         Enviar mensaje →
+
                     </button>
 
                 </form>
@@ -1328,131 +1436,138 @@
     </main>
 
 
-   
-<!-- =====================================
-     13. FOOTER
-====================================== -->
+    <!-- =====================================
+         13. PIE DE PÁGINA (FOOTER)
+    ====================================== -->
 
-<footer class="footer">
+    <footer class="footer bg-dark text-white">
 
-    <div class="footer-container">
+        <div class="footer-container">
 
-        <!-- MARCA -->
-        <div class="footer-columna footer-marca-columna">
+            <!-- MARCA -->
+            <div class="footer-columna footer-marca-columna">
 
-            <a href="#inicio" class="footer-marca">
-                ESSENCE<span>.</span>
-            </a>
+                <a href="#inicio" class="footer-marca">
+                    ESSENCE<span>.</span>
+                </a>
 
-            <p>
                 <p>
                     Essence Perfumes: descubre perfumes y fragancias
                     para hombre y mujer. Encuentra aromas que reflejen
                     tu personalidad y estilo en Callao, Perú.
                 </p>
-            </p>
 
-            <div class="footer-frase">
-                <span>✧</span>
-                DEFINE TU ESENCIA
+                <div class="footer-frase">
+                    <span>✧</span>
+                    DEFINE TU ESENCIA
+                </div>
+
+            </div>
+
+            <!-- NAVEGACIÓN -->
+            <div class="footer-columna">
+
+                <h3>Explorar</h3>
+
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#productos">Colección</a></li>
+                    <li><a href="#galeria">Promociones</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                </ul>
+
+            </div>
+
+            <!-- INFORMACIÓN -->
+            <div class="footer-columna">
+
+                <h3>Atención al cliente</h3>
+
+                <ul>
+                    <li><a href="#contacto">Contáctanos</a></li>
+                    <li><a href="#contacto">Consultas</a></li>
+                    <li><a href="#newsletter">Suscripciones</a></li>
+                    <li><a href="#contacto">Ayuda</a></li>
+                </ul>
+
+            </div>
+
+            <!-- REDES SOCIALES -->
+            <div class="footer-columna footer-social">
+
+                <h3>Conecta con nosotros</h3>
+
+                <p>
+                    Síguenos y descubre las últimas novedades
+                    de nuestro universo de fragancias.
+                </p>
+
+                <div class="footer-redes">
+
+                    <a
+                        href="https://www.instagram.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        IG
+                    </a>
+
+                    <a
+                        href="https://www.facebook.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Facebook">
+                        FB
+                    </a>
+
+                    <a
+                        href="https://www.tiktok.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="TikTok">
+                        TK
+                    </a>
+
+                </div>
+
             </div>
 
         </div>
 
+        <!-- SEPARADOR -->
+        <div class="footer-separador"></div>
 
-        <!-- NAVEGACION -->
-        <div class="footer-columna">
-
-            <h3>Explorar</h3>
-
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#productos">Colección</a></li>
-                <li><a href="#galeria">Promociones</a></li>
-                <li><a href="#beneficios">Beneficios</a></li>
-            </ul>
-
-        </div>
-
-
-        <!-- INFORMACION -->
-        <div class="footer-columna">
-
-            <h3>Atención al cliente</h3>
-
-            <ul>
-                <li><a href="#contacto">Contáctanos</a></li>
-                <li><a href="#contacto">Consultas</a></li>
-                <li><a href="#newsletter">Suscripciones</a></li>
-                <li><a href="#contacto">Ayuda</a></li>
-            </ul>
-
-        </div>
-
-
-        <!-- REDES SOCIALES -->
-        <div class="footer-columna footer-social">
-
-            <h3>Conecta con nosotros</h3>
+        <!-- FOOTER INFERIOR -->
+        <div class="footer-inferior">
 
             <p>
-                Síguenos y descubre las últimas novedades
-                de nuestro universo de fragancias.
+                © 2026 Essence Perfumes.
+                Todos los derechos reservados.
             </p>
 
-            <div class="footer-redes">
+            <div class="footer-inferior-enlaces">
 
-                <a href="https://www.instagram.com/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Instagram">
-                    IG
+                <a href="#inicio">
+                    Volver arriba ↑
                 </a>
 
-                <a href="https://www.facebook.com/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Facebook">
-                    FB
-                </a>
-
-                <a href="https://www.tiktok.com/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="TikTok">
-                    TK
-                </a>
+                <span>
+                    Hecho con elegancia ✧
+                </span>
 
             </div>
 
         </div>
 
-    </div>
+    </footer>
 
 
-    <!-- SEPARADOR -->
-    <div class="footer-separador"></div>
+    <!-- =====================================
+         14. BOOTSTRAP JAVASCRIPT
+    ====================================== -->
 
-
-    <!-- FOOTER INFERIOR -->
-    <div class="footer-inferior">
-
-        <p>
-            © 2026 Essence Perfumes.
-            Todos los derechos reservados.
-        </p>
-
-        <div class="footer-inferior-enlaces">
-            <a href="#inicio">Volver arriba ↑</a>
-            <span>Hecho con elegancia ✧</span>
-            
-        </div>
-
-    </div>
-
-</footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
